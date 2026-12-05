@@ -4,7 +4,7 @@ import { useNavigate, useParams } from "react-router-dom";
 function ArticleDetail() {
   const { id } = useParams();
   const navigate = useNavigate();
-  const [articleTitle, setArticleTitle] = useState("");
+  const [, setArticleTitle] = useState("");
 
   useEffect(() => {
 
